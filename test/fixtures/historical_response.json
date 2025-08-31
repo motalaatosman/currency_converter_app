@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "timeframe": true,
+  "start_date": "2025-08-22",
+  "end_date": "2025-08-28",
+  "source": "USD",
+  "quotes": {
+    "2025-08-22": { "USDEUR": 0.91 },
+    "2025-08-23": { "USDEUR": 0.92 },
+    "2025-08-24": { "USDEUR": 0.93 }
+  }
+}

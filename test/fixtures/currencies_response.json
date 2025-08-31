@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "symbols": {
+    "USD": {
+      "description": "United States Dollar"
+    },
+    "EUR": {
+      "description": "Euro"
+    },
+    "GBP": {
+      "description": "British Pound"
+    }
+  }
+}

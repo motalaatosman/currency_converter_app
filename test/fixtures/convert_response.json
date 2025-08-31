@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "query": {
+    "from": "USD",
+    "to": "EUR",
+    "amount": 100
+  },
+  "result": 91.5
+}
